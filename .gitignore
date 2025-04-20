@@ -27,12 +27,10 @@ env/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
 # Environment variables
-.env
 
 # Audio files
 *.wav
@@ -48,3 +46,9 @@ ffmpeg-*/
 # System files
 .DS_Store
 Thumbs.db 
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules
